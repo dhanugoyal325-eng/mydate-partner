@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MyDate Partner — discover verified adult companions for friendly, non-sexual companionship in India.">
+<title>MyDate Partner | Find Your Companion</title>
+<style>
+:root{--ink:#201b32;--muted:#706b7d;--brand:#7654d6;--brand2:#5635b6;--bg:#f7f5fc;--line:#e9e5f1;--white:#fff;--green:#16845b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{font-size:21px;font-weight:850;letter-spacing:-.7px;color:var(--ink);text-decoration:none}.logo span{color:var(--brand)}.navlinks{display:flex;align-items:center;gap:24px}.navlinks a{color:#514b60;text-decoration:none;font-size:14px;font-weight:650}.navlinks a:hover{color:var(--brand)}.nav-cta,.primary{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:12px 17px;font-weight:750}.nav-cta:hover,.primary:hover{background:var(--brand2)}.menu{display:none;border:1px solid var(--line);background:white;border-radius:10px;padding:9px 12px}
+.hero{background:linear-gradient(120deg,#211a3a 0%,#3b2a69 58%,#7052c7 100%);color:white;padding:74px 0 66px;overflow:hidden}.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:36px}.eyebrow{display:inline-flex;gap:8px;align-items:center;background:#ffffff1c;border:1px solid #ffffff38;padding:7px 11px;border-radius:99px;font-size:12px;font-weight:750;letter-spacing:.4px}.dot{width:7px;height:7px;background:#70e2b0;border-radius:50%}h1{font-size:clamp(38px,5vw,60px);line-height:1.04;letter-spacing:-2px;margin:19px 0 16px}.hero p{color:#e3ddf3;line-height:1.7;max-width:530px;margin:0 0 25px}.searchbox{background:white;border-radius:16px;padding:12px;display:flex;gap:9px;box-shadow:0 15px 45px #120d2b40;max-width:600px}.searchbox input,.searchbox select{border:0;outline:0;min-width:0;padding:10px;color:var(--ink);background:white;flex:1}.searchbox button{white-space:nowrap}.hero-note{font-size:12px;color:#d5cdec;margin-top:13px!important}.hero-art{min-height:280px;display:grid;place-items:center;position:relative}.orbit{width:min(340px,80vw);aspect-ratio:1;border:1px solid #ffffff35;border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#ffffff1e,transparent 65%)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;inset:28px}.orbit:after{inset:58px}.heart{font-size:76px;filter:drop-shadow(0 15px 20px #140c2b70)}.float-card{position:absolute;background:white;color:var(--ink);padding:12px 15px;border-radius:14px;box-shadow:0 12px 35px #160d2b45;font-size:13px;font-weight:750}.float-card small{display:block;color:var(--muted);font-weight:500;margin-top:3px}.fc1{top:28px;left:-4px}.fc2{bottom:32px;right:-5px}
+section{padding:60px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:24px}.kicker{color:var(--brand);font-size:12px;font-weight:850;letter-spacing:1.1px;text-transform:uppercase}.section-head h2{font-size:clamp(26px,3vw,36px);letter-spacing:-1px;margin:7px 0 0}.section-head p{color:var(--muted);margin:7px 0 0;line-height:1.5}.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}.filters input,.filters select{background:white;border:1px solid var(--line);border-radius:11px;padding:11px 13px;color:var(--ink);outline-color:var(--brand)}.filters input{flex:1;min-width:190px}.profiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.profile{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:.2s;box-shadow:0 5px 18px #2b1c4b08}.profile:hover{transform:translateY(-3px);box-shadow:0 14px 30px #2b1c4b12}.avatar{height:205px;display:grid;place-items:center;font-size:68px;background:linear-gradient(135deg,#e9e2fb,#f9e9f1);position:relative}.avatar.male{background:linear-gradient(135deg,#dceafa,#e8e3fc)}.demo-label{position:absolute;left:12px;top:12px;background:#fff;color:#51456e;padding:6px 9px;border-radius:99px;font-size:10px;font-weight:850;letter-spacing:.3px}.profile-body{padding:16px}.profile-top{display:flex;justify-content:space-between;gap:8px;align-items:center}.profile h3{font-size:17px;margin:0}.age{color:var(--muted);font-size:13px}.verified{color:var(--green);font-size:11px;font-weight:750;margin-top:5px}.city{color:var(--muted);font-size:13px;margin:10px 0}.tags{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 15px}.tag{font-size:11px;background:#f2effa;color:#5f4a96;border-radius:99px;padding:6px 9px}.card-actions{display:flex;gap:8px}.card-actions button{flex:1;padding:10px;border-radius:10px;font-size:13px;font-weight:750}.outline{background:white;border:1px solid var(--line);color:var(--ink)}.empty{grid-column:1/-1;text-align:center;padding:42px 15px;background:white;border:1px dashed #d8d0e8;border-radius:16px;color:var(--muted)}
+.how{background:#fff}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}.step{border:1px solid var(--line);border-radius:16px;padding:22px}.step-no{width:38px;height:38px;border-radius:12px;background:#f0ebfc;color:var(--brand);display:grid;place-items:center;font-weight:850}.step h3{margin:15px 0 7px;font-size:17px}.step p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+.safety{background:#f0ecfa}.safety-box{display:flex;gap:18px;align-items:flex-start;background:white;border:1px solid #e5def5;border-radius:17px;padding:22px}.shield{font-size:30px}.safety h2{margin:0 0 8px}.safety p,.safety li{color:var(--muted);line-height:1.65;font-size:14px}.safety ul{padding-left:19px;margin-bottom:0}
+footer{background:#211a36;color:#eee8fa;padding:34px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot p{color:#c4badb;font-size:13px;line-height:1.6;max-width:560px}.foot a{color:#e4dafa;margin-left:14px;font-size:13px}
+.modal-backdrop{display:none;position:fixed;inset:0;background:#160f2b99;z-index:30;padding:18px;overflow:auto;align-items:center;justify-content:center}.modal-backdrop.show{display:flex}.modal{background:white;border-radius:18px;width:min(520px,100%);padding:24px;position:relative;max-height:calc(100vh - 36px);overflow:auto}.modal h2{margin:0 35px 8px 0}.modal-sub{color:var(--muted);font-size:13px;line-height:1.5;margin:0 0 18px}.close{position:absolute;right:17px;top:14px;border:0;background:#f1eef7;border-radius:9px;width:34px;height:34px;font-size:20px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:13px;font-weight:750}.field input,.field select,.field textarea{border:1px solid var(--line);border-radius:10px;padding:11px;outline-color:var(--brand);width:100%;background:white}.field textarea{min-height:75px;resize:vertical}.check{display:flex;gap:9px;align-items:flex-start;font-size:12px;color:var(--muted);line-height:1.5;margin:14px 0}.check input{margin-top:2px}.full{width:100%}.notice{font-size:11px;color:var(--muted);line-height:1.5;margin-top:12px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#211a36;color:white;padding:12px 17px;border-radius:12px;box-shadow:0 8px 25px #0002;display:none;z-index:50;font-size:13px;max-width:calc(100% - 30px)}
+@media(max-width:800px){.hero-inner{grid-template-columns:1fr}.hero{padding:55px 0 40px}.hero-art{min-height:220px}.orbit{width:235px}.heart{font-size:58px}.fc1{left:5%}.fc2{right:5%}.profiles{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:71px;left:0;right:0;background:white;padding:18px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}}
+@media(max-width:560px){.wrap{width:min(100% - 26px,1120px)}.nav{height:64px}.navlinks{top:63px}.hero{padding:43px 0 28px}h1{font-size:40px}.searchbox{flex-direction:column}.searchbox input,.searchbox select{border-bottom:1px solid var(--line);padding:12px}.searchbox button{width:100%}section{padding:45px 0}.profiles{grid-template-columns:1fr 1fr;gap:10px}.avatar{height:145px;font-size:54px}.profile-body{padding:11px}.profile h3{font-size:15px}.card-actions{flex-direction:column}.card-actions button{padding:9px}.steps{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.safety-box{padding:17px}.foot{display:block}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">MyDate <span>Partner</span></a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#profiles">Explore</a><a href="#how">How it works</a><a href="#safety">Safety</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> INDIA COMPANIONSHIP PLATFORM</span>
+      <h1>Good company.<br>Genuine moments.</h1>
+      <p>Discover adult companions for friendly conversation, coffee, events and shared interests. Connect respectfully and make plans that feel comfortable for everyone.</p>
+      <div class="searchbox">
+        <input id="heroCity" list="cities" placeholder="Enter a city (e.g. Delhi)" aria-label="Search city">
+        <select id="heroGender" aria-label="Choose companion type"><option value="All">All companions</option><option>Female</option><option>Male</option></select>
+        <button class="primary" id="heroSearch">Explore profiles</button>
+      </div>
+      <p class="hero-note">18+ only · Friendly, non-sexual companionship · Demo profiles</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="orbit"><div class="heart">♡</div><div class="float-card fc1">✦ Respect first<small>Comfort & consent matter</small></div><div class="float-card fc2">☕ Meet in public<small>Make safe plans</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="profiles">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="kicker">Discover people</div><h2>Explore companions</h2><p>Sample listings show how profiles will look on your website.</p></div>
+    </div>
+    <div class="filters">
+      <input id="searchInput" placeholder="Search by name, city or interest..." aria-label="Search profiles">
+      <select id="cityFilter" aria-label="Filter by city"><option value="All">All cities</option><option>Delhi</option><option>Mumbai</option><option>Jaipur</option><option>Bengaluru</option><option>Pune</option><option>Gurugram</option></select>
+      <select id="genderFilter" aria-label="Filter by gender"><option value="All">All companions</option><option>Female</option><option>Male</option></select>
+    </div>
+    <div class="profiles" id="profileGrid" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="kicker">Simple & respectful</div><h2>How it works</h2>
+    <div class="steps">
+      <article class="step"><div class="step-no">01</div><h3>Explore profiles</h3><p>Browse adult profiles, interests and cities. Sample profiles are placeholders, not real people.</p></article>
+      <article class="step"><div class="step-no">02</div><h3>Send a request</h3><p>Choose a date and a public meeting idea. A request is not a confirmed booking.</p></article>
+      <article class="step"><div class="step-no">03</div><h3>Confirm together</h3><p>Both people should agree on the plan, boundaries, time and public meeting place.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="safety" id="safety">
+  <div class="wrap">
+    <div class="safety-box">
+      <div class="shield">🛡️</div><div>
+        <h2>Safety, consent & trust</h2>
+        <p>MyDate Partner is designed for lawful, friendly, non-sexual companionship between consenting adults aged 18 or older.</p>
+        <ul><li>Only publish profiles with the person's informed permission and verified age/identity.</li><li>Meet in public places; never pressure anyone or ignore boundaries.</li><li>Do not publish private phone numbers, home addresses or identity documents.</li><li>Provide clear reporting, blocking, moderation and privacy processes before launching publicly.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap foot">
+    <div><a class="logo" href="#" style="color:white">MyDate <span>Partner</span></a><p>Friendly connections, built on respect. This starter website is a front-end demo and does not provide real identity verification, payments or confirmed bookings.</p></div>
+    <div><a href="#safety">Safety</a><a href="mailto:hello@example.com">Contact</a></div>
+  </div>
+</footer>
+
+<datalist id="cities"><option value="Delhi"><option value="Mumbai"><option value="Jaipur"><option value="Bengaluru"><option value="Pune"><option value="Gurugram"></datalist>
+
+<div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="closeModal" aria-label="Close">×</button>
+    <h2 id="modalTitle">Send a booking request</h2>
+    <p class="modal-sub" id="modalProfile">Choose a date and share a little about your proposed public meetup.</p>
+    <form id="bookingForm">
+      <input type="hidden" id="companionId">
+      <div class="field"><label for="yourName">Your name</label><input id="yourName" required maxlength="60" autocomplete="name" placeholder="Enter your name"></div>
+      <div class="field"><label for="yourEmail">Email address</label><input id="yourEmail" type="email" required maxlength="120" autocomplete="email" placeholder="you@example.com"></div>
+      <div class="field"><label for="meetDate">Preferred date</label><input id="meetDate" type="date" required></div>
+      <div class="field"><label for="meetIdea">Public meetup idea</label><select id="meetIdea" required><option value="">Choose an idea</option><option>Coffee shop</option><option>Public event</option><option>Museum or gallery</option><option>Public park during open hours</option><option>Other public place</option></select></div>
+      <div class="field"><label for="message">Message (optional)</label><textarea id="message" maxlength="400" placeholder="Share your interests or proposed plan"></textarea></div>
+      <label class="check"><input type="checkbox" id="adultConfirm" required><span>I confirm that I am 18 or older, and understand this is a request for friendly, non-sexual companionship only.</span></label>
+      <label class="check"><input type="checkbox" id="consentConfirm" required><span>I will respect the other person's consent, privacy and boundaries. I understand this request is not a confirmed booking.</span></label>
+      <button class="primary full" type="submit">Save demo request</button>
+      <p class="notice">Demo only: this form saves the request in this browser on this device. It does not send an email or notify the companion. Do not enter sensitive personal information.</p>
+    </form>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const companions = [
+ {id:1,name:"Aanya",age:25,gender:"Female",city:"Delhi",emoji:"👩🏻",interests:["Coffee","Books","Art"],about:"Enjoys relaxed conversations, bookshops and art exhibitions."},
+ {id:2,name:"Rohan",age:27,gender:"Male",city:"Mumbai",emoji:"👨🏻",interests:["Movies","Food","Music"],about:"Loves cinema, trying cafés and discovering live music."},
+ {id:3,name:"Meera",age:24,gender:"Female",city:"Jaipur",emoji:"👩🏽",interests:["Travel","Culture","Reading"],about:"Interested in local culture, heritage walks and reading."},
+ {id:4,name:"Kabir",age:29,gender:"Male",city:"Bengaluru",emoji:"👨🏽",interests:["Technology","Coffee","Fitness"],about:"Enjoys tech conversations, coffee and outdoor activities."},
+ {id:5,name:"Ishita",age:26,gender:"Female",city:"Pune",emoji:"👩🏼",interests:["Music","Painting","Food"],about:"A creative person who enjoys painting and exploring food spots."},
+ {id:6,name:"Arjun",age:28,gender:"Male",city:"Gurugram",emoji:"👨🏼",interests:["Sports","Books","Travel"],about:"Likes sports, travel stories and thoughtful conversations."}
+];
+const grid=document.getElementById("profileGrid");
+const searchInput=document.getElementById("searchInput");
+const cityFilter=document.getElementById("cityFilter");
+const genderFilter=document.getElementById("genderFilter");
+function renderProfiles(){
+ const q=searchInput.value.trim().toLowerCase(), city=cityFilter.value, gender=genderFilter.value;
+ const list=companions.filter(p=>(city==="All"||p.city===city)&&(gender==="All"||p.gender===gender)&&[p.name,p.city,p.gender,...p.interests].join(" ").toLowerCase().includes(q));
+ grid.innerHTML="";
+ if(!list.length){grid.innerHTML='<div class="empty">No matching sample profiles. Try another city or search term.</div>';return}
+ list.forEach(p=>{
+  const card=document.createElement("article");card.className="profile";
+  const avatar=document.createElement("div");avatar.className="avatar "+(p.gender==="Male"?"male":"");avatar.innerHTML='<span class="demo-label">SAMPLE PROFILE</span>';const face=document.createElement("span");face.textContent=p.emoji;avatar.appendChild(face);
+  const body=document.createElement("div");body.className="profile-body";
+  const top=document.createElement("div");top.className="profile-top";const title=document.createElement("h3");title.textContent=p.name;const age=document.createElement("span");age.className="age";age.textContent=p.age+" · "+p.gender;top.append(title,age);
+  const verified=document.createElement("div");verified.className="verified";verified.textContent="● Demo listing · Not verified";
+  const cityEl=document.createElement("div");cityEl.className="city";cityEl.textContent="⌖ "+p.city+" · India";
+  const about=document.createElement("p");about.style.cssText="font-size:12px;color:#706b7d;line-height:1.5;margin:0";about.textContent=p.about;
+  const tags=document.createElement("div");tags.className="tags";p.interests.forEach(t=>{const s=document.createElement("span");s.className="tag";s.textContent=t;tags.appendChild(s)});
+  const actions=document.createElement("div");actions.className="card-actions";const details=document.createElement("button");details.className="outline";details.textContent="Details";details.addEventListener("click",()=>showToast(p.name+": "+p.about));const book=document.createElement("button");book.className="primary";book.textContent="Request";book.addEventListener("click",()=>openBooking(p));actions.append(details,book);
+  body.append(top,verified,cityEl,about,tags,actions);card.append(avatar,body);grid.appendChild(card);
+ });
+}
+function showToast(msg){const t=document.getElementById("toast");t.textContent=msg;t.style.display="block";clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display="none",3200)}
+function openBooking(p){document.getElementById("companionId").value=p.id;document.getElementById("modalProfile").textContent="Requesting a friendly meetup with "+p.name+" in "+p.city+". This is a sample profile.";document.getElementById("bookingModal").classList.add("show");document.body.style.overflow="hidden"}
+function closeBooking(){document.getElementById("bookingModal").classList.remove("show");document.body.style.overflow=""}
+[searchInput,cityFilter,genderFilter].forEach(el=>el.addEventListener("input",renderProfiles));
+document.getElementById("heroSearch").addEventListener("click",()=>{searchInput.value="";cityFilter.value=document.getElementById("heroCity").value.trim()||"All";genderFilter.value=document.getElementById("heroGender").value;document.getElementById("profiles").scrollIntoView({behavior:"smooth"});renderProfiles()});
+document.getElementById("closeModal").addEventListener("click",closeBooking);
+document.getElementById("bookingModal").addEventListener("click",e=>{if(e.target.id==="bookingModal")closeBooking()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeBooking()});
+document.getElementById("meetDate").min=new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
+document.getElementById("bookingForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const p=companions.find(x=>x.id===Number(document.getElementById("companionId").value));
+ const request={id:Date.now(),companion:p?p.name:"Unknown",name:document.getElementById("yourName").value.trim(),email:document.getElementById("yourEmail").value.trim(),date:document.getElementById("meetDate").value,idea:document.getElementById("meetIdea").value,message:document.getElementById("message").value.trim(),createdAt:new Date().toISOString()};
+ try{const old=JSON.parse(localStorage.getItem("mydate_demo_requests")||"[]");old.push(request);localStorage.setItem("mydate_demo_requests",JSON.stringify(old));}
+ catch(err){showToast("Could not save in this browser. Please check browser storage.");return}
+ e.target.reset();closeBooking();showToast("Demo request saved on this device only. No booking has been sent or confirmed.");
+});
+document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("navlinks").classList.toggle("open"));
+document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("open")));
+renderProfiles();
+</script>
+</body>
+</html>
